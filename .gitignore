@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Databases
+*.db
+*.sqlite3
+
+# Node dependencies
+node_modules/
+dist/
+
+# Python environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
